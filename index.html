@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Product App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Product Management App</h2>
+
+<input type="text" id="searchBox" placeholder="Search product here">
+
+<button onclick="changeView()">Change View</button>
+
+<div id="list"></div>
+
+<h3>Add New Product</h3>
+
+<form onsubmit="addNewProduct(event)">
+  <input id="pname" placeholder="Product name" required>
+  <input id="pprice" type="number" placeholder="Price" required>
+  <input id="pcategory" placeholder="Category" required>
+  <input id="pstock" type="number" placeholder="Stock">
+  <input id="pdesc" placeholder="Description">
+  <button>Add Product</button>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>
